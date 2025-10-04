@@ -1,0 +1,27 @@
+@import "tailwindcss";
+*{
+      font-family: "Inter", sans-serif;
+
+}
+.greenbox .drovdown{
+display: none;
+}
+.greenbox:hover .drovdown{
+display: block;
+}
+
+.left{
+      background-image: url(../public/grocery-banner.png);
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      border-radius: 10px;
+}
+
+.right{
+      background-image: url(../public/grocery-banner-2.jpg);
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+       border-radius: 10px;
+}
